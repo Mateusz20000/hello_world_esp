@@ -1,4 +1,4 @@
-# Unused directories
+# Unused directories =======================================
 .devcontainer
 .vscode
 build
@@ -35,6 +35,8 @@ build/
 *.map
 flasher_args.json # Generated in build directory
 sdkconfig.old
+
+# ESP-IDF sdkconfig =========================================
 sdkconfig
 
 # ESP-IDF dependencies
